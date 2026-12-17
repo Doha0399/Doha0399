@@ -37,7 +37,7 @@ I specialize in building automated KPI dashboards, scalable data-cleaning workfl
 - **Business Problem:** Leadership lacked real-time visibility into operational KPIs, relying on time-consuming manual spreadsheets.
 - **Solution:** Built automated monthly reporting dashboards using **Google Looker Studio** and **Metabase** to track core operational, retention, and efficiency metrics.
 - **Impact:** Streamlined recurring reporting workflows and enabled consistent data-driven decision-making across teams *(screenshots anonymized for client confidentiality)*.
-- 🚧 *Repository coming soon*
+- 🚧 - 🔗 [View Repository](https://github.com/Doha0399/healthtech-monthly-kpi-automation)
 
 #### 2. Healthcare & Medication Catalog Data Mapping
 - **Business Problem:** Inconsistent naming conventions across large pharmaceutical datasets caused duplication and reporting gaps.
